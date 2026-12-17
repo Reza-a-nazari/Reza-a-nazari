@@ -24,19 +24,19 @@ I enjoy exploring new technologies, solving challenging problems, and continuous
 
 ### 💻 Programming Languages
 
-\<p>
+\<p align="center">
 &#x20; \<img src="[https://skillicons.dev/icons?i=cs,py,cpp,c](https://skillicons.dev/icons?i=cs,py,cpp,c)" />
 \</p>
 
 ### ⚙️ Frameworks & Development
 
-\<p>
+\<p align="center">
 &#x20; \<img src="[https://skillicons.dev/icons?i=dotnet,visualstudio,vscode,git,github,blazor](https://skillicons.dev/icons?i=dotnet,visualstudio,vscode,git,github,blazor)" />
 \</p>
 
 ### 🖥️ Other Tools & Technologies
 
-\<p>
+\<p align="center">
 &#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,windows,html,css](https://skillicons.dev/icons?i=linux,ubuntu,windows,html,css)" />
 \</p>
 
@@ -56,18 +56,13 @@ I enjoy exploring new technologies, solving challenging problems, and continuous
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Reza-a-nazari&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Reza-a-nazari\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Reza-a-nazari&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Reza-a-nazari\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Reza-a-nazari&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Reza-a-nazari\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Reza-a-nazari&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Reza-a-nazari\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ## 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Reza-a-nazari&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Reza-a-nazari\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Reza-a-nazari&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Reza-a-nazari\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
